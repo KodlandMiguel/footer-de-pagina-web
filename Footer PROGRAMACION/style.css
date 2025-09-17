@@ -1,0 +1,218 @@
+/* Fuente y estilo general */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background-color: #d6ff4d;
+  color: #000;
+}
+
+/* Header */
+.header {
+  width: 100%;
+  background-color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.logo {
+  font-weight: 600;
+  font-size: 22px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #000;
+  margin: 0 12px;
+  font-size: 15px;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+.acciones {
+  display: flex;
+  align-items: center;
+}
+
+.btn-azul {
+  background-color: #4c8dff;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 15px;
+}
+
+.plataforma {
+  color: #000;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 150px 50px 50px;
+  gap: 30px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.hero-img {
+  width: 250px;
+  margin-top: 20px;
+  border-radius: 12px;
+}
+
+.artista {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* Texto lateral */
+.hero-text {
+  max-width: 300px;
+}
+
+.hero-text p {
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.avatars {
+  display: flex;
+  gap: 10px;
+}
+
+.avatar img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+
+/* Formulario */
+.form-container {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 280px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.form-container h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.form-container input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #4c8dff;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.telefono {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.codigo-pais {
+  background-color: #f0f0f0;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.btn-continuar {
+  width: 100%;
+  padding: 10px;
+  background-color: #bdbdbd;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* Footer */
+.footer {
+  background-color: #fff;
+  padding: 30px 50px;
+  margin-top: 50px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.footer-logo p {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  display: block;
+  text-decoration: none;
+  color: #000;
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+
+.legal-links a {
+  margin-left: 15px;
+  color: #000;
+  text-decoration: none;
+}
+
+.legal-links a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+}
